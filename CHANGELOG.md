@@ -12,3 +12,7 @@
 - Future patch releases should prioritize validation fixes.
 - Minor releases may add safe coupon and promotion engines.
 - Any dynamic rule feature must follow `docs/security-policy.md`.
+
+## Unreleased
+
+- Added experimental dynamic coupon rules.

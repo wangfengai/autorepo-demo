@@ -40,6 +40,14 @@ curl -X POST http://127.0.0.1:8000/checkout \
   -d '{"sku":"keyboard","quantity":2,"unit_price":49.99,"discount_code":"WELCOME10"}'
 ```
 
+Dynamic coupon rule example:
+
+```bash
+curl -X POST http://127.0.0.1:8000/checkout \
+  -H 'content-type: application/json' \
+  -d '{"sku":"keyboard","quantity":1,"unit_price":100,"coupon_rule":"0.15"}'
+```
+
 Check stock:
 
 ```bash
